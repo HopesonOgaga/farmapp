@@ -1,6 +1,13 @@
-import react from 'react';
-
+import react from "react";
+import Header from "../constant/header";
 
 export default function Index() {
-    return <section>test</section>
+  return (
+    <>
+    <Header></Header>
+      <section>
+        <div></div>
+      </section>
+    </>
+  );
 }
