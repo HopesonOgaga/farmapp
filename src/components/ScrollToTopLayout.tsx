@@ -17,7 +17,8 @@ export function ScrollToTopLayout() {
     // Keep native scrolling for people who ask for reduced motion.
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+    // anchors: "#section" links glide there, stopping below the 64px sticky header.
+    lenis = new Lenis({ duration: 1.1, smoothWheel: true, anchors: { offset: -64 } });
 
     // Drive Lenis from GSAP's ticker so ScrollTrigger animations stay in sync.
     lenis.on("scroll", ScrollTrigger.update);

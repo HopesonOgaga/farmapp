@@ -59,7 +59,7 @@ export default function Hero() {
 
           <h1
             data-hero
-            className="font-['Playfair_Display'] text-4xl font-semibold leading-[1.1] tracking-tight text-main sm:text-5xl lg:text-6xl"
+            className="font-['Playfair_Display'] text-4xl font-semibold leading-[1.1] tracking-tight text-main sm:text-5xl lg:text-7xl"
           >
             Farming the future,
             <br />

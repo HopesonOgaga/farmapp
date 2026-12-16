@@ -9,5 +9,12 @@
   --color-forest-muted: #4a6262;  
   --color-harvest: #ff6b35;
   --color-harvest-hover: #e85a24;
-  --color-harvest-ink: #c2410c;   
+  --color-harvest-ink: #c2410c;
+
+  --animate-marquee: marquee 40s linear infinite;
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
