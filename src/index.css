@@ -2,7 +2,7 @@
 
 @import "tailwindcss";
 
-/* @theme {
+@theme {
   --color-main: #ffffff;
   --color-forest: #153131;
   --color-forest-soft: #eef3f2;   
@@ -10,4 +10,4 @@
   --color-harvest: #ff6b35;
   --color-harvest-hover: #e85a24;
   --color-harvest-ink: #c2410c;   
-} */
+}

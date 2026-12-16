@@ -1,13 +1,11 @@
-import react from "react";
 import Header from "../constant/header";
+import Hero from "../components/Hero";
 
 export default function Index() {
   return (
     <>
-    <Header></Header>
-      <section>
-        <div></div>
-      </section>
+      <Header />
+      <Hero />
     </>
   );
 }
